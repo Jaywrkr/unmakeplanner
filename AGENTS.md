@@ -1,0 +1,1 @@
+Lee README.md primero. planner.js y planner.css son compartidos con Jaywrkr/JAYCONTENTPLANNER (app/) y Jaywrkr/core-contenido: no los cambies solo aquí. Rama nueva por trabajo; commit y push; Jay fusiona. Cada rama sube la versión en index.html (APP.version y ?v=) y en sw.js (V) y agrega una línea a CAMBIOS.md.

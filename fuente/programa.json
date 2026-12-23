@@ -1,0 +1,201 @@
+{
+ "nota": "Cola de contenido de Unmake para Instagram. Máximo una pieza por día. La edita la app por /api/programa. categoria = una de las 10 categorías de ideas (sin ritmo fijo).",
+ "piezas": [
+  {
+   "id": "u01",
+   "para": "ig",
+   "tipo": "carrusel",
+   "categoria": "ingenio",
+   "idea": "Un cartel que se deshace: en cada lámina le quitamos una decisión",
+   "cap": "Un cartel, siete veces.\nEn cada lámina le quitamos una decisión: el color, la letra, el orden, la jerarquía, las palabras.\n\nLo que se va al final es justo lo que hacemos.\n\n¿Cuál quitarías primero?",
+   "media": [
+    "/media/banco/A1.jpg",
+    "/media/banco/A2.jpg",
+    "/media/banco/A3.jpg",
+    "/media/banco/A4.jpg",
+    "/media/banco/A5.jpg",
+    "/media/banco/A6.jpg",
+    "/media/banco/A7.jpg"
+   ],
+   "portada": "/media/banco/A1.jpg",
+   "redes": {},
+   "descartada": false
+  },
+  {
+   "id": "u02",
+   "para": "ig",
+   "tipo": "carrusel",
+   "categoria": "formatos raros",
+   "idea": "un · ma · ke.: tres posts que arman el nombre en la grilla",
+   "cap": "Sola no dice nada. Mira nuestro perfil.\n\n(Son 3 posts con el mismo texto: subir «ke.», luego «ma» y al final «un», el mismo día.)",
+   "media": [
+    "/media/banco/B3.jpg",
+    "/media/banco/B2.jpg",
+    "/media/banco/B1.jpg"
+   ],
+   "portada": "/media/banco/B3.jpg",
+   "redes": {},
+   "descartada": false
+  },
+  {
+   "id": "u03",
+   "para": "ig",
+   "tipo": "reel",
+   "categoria": "lab",
+   "idea": "Lab · Respira: tu respiración dibuja",
+   "cap": "Lab / Respira.\nSoplas cerca del micrófono y tu respiración dibuja. A los 30 segundos queda un retrato que solo tú podías hacer.\n\nPruébalo desde el celular: unmake.studio/lab/respira",
+   "media": [
+    "/media/banco/r04.mp4"
+   ],
+   "portada": "/media/banco/r04-portada.jpg",
+   "redes": {},
+   "descartada": false
+  },
+  {
+   "id": "u04",
+   "para": "ig",
+   "tipo": "carrusel",
+   "categoria": "ingenio",
+   "idea": "Rediseñamos lo que nadie diseña: letrero, ticket de turno y funda del pan",
+   "cap": "Rediseñamos lo que nadie diseña.\nNº 1 a 3: el letrero de «Se vende», el ticket de turno y la funda del pan.\n\nSi lo pequeño se puede cuidar así, imagina lo grande.\n\n¿Qué objeto rediseñamos después?",
+   "media": [
+    "/media/banco/C1.jpg",
+    "/media/banco/C2.jpg",
+    "/media/banco/C3.jpg",
+    "/media/banco/C4.jpg"
+   ],
+   "portada": "/media/banco/C1.jpg",
+   "redes": {},
+   "descartada": false
+  },
+  {
+   "id": "u05",
+   "para": "ig",
+   "tipo": "reel",
+   "categoria": "trabajo real",
+   "idea": "Coresolutions: la web recorrida en el celular",
+   "cap": "Coresolutions.\nInfraestructura, nube y ciberseguridad explicadas sin que parezcan complicadas: lo que se ve y lo que lo sostiene.\n\nEstrategia, diseño y desarrollo web: Unmake.",
+   "media": [
+    "/media/banco/r02.mp4"
+   ],
+   "portada": "/media/banco/r02-portada.jpg",
+   "redes": {},
+   "descartada": false
+  },
+  {
+   "id": "u06",
+   "para": "ig",
+   "tipo": "carrusel",
+   "categoria": "ingenio",
+   "idea": "Brief imposible nº 1: un logo para el silencio",
+   "cap": "Brief imposible nº 1: un logo para el silencio.\n\nDescartamos lo obvio y lo resolvimos con el nombre mismo: cada letra suena menos que la anterior.\n\nDéjanos el próximo brief imposible en los comentarios. Elegimos uno y lo resolvemos en serio.",
+   "media": [
+    "/media/banco/D1.jpg",
+    "/media/banco/D2.jpg",
+    "/media/banco/D3.jpg",
+    "/media/banco/D4.jpg"
+   ],
+   "portada": "/media/banco/D1.jpg",
+   "redes": {},
+   "descartada": false
+  },
+  {
+   "id": "u07",
+   "para": "ig",
+   "tipo": "reel",
+   "categoria": "lab",
+   "idea": "Loop: las letras se caen y vuelven",
+   "cap": "Deshacer también es diseñar.",
+   "media": [
+    "/media/banco/r05.mp4"
+   ],
+   "portada": "/media/banco/r05-portada.jpg",
+   "redes": {},
+   "descartada": false
+  },
+  {
+   "id": "u08",
+   "para": "ig",
+   "tipo": "post",
+   "categoria": "juego",
+   "idea": "Los detalles no se ven. Se notan. (frase escondida con zoom)",
+   "cap": "Mira de cerca.",
+   "media": [
+    "/media/banco/F1.jpg"
+   ],
+   "portada": "/media/banco/F1.jpg",
+   "redes": {},
+   "descartada": false
+  },
+  {
+   "id": "u09",
+   "para": "ig",
+   "tipo": "post",
+   "categoria": "postura",
+   "idea": "Tu negocio merece verse como lo que es",
+   "cap": "Tu negocio merece verse como lo que es.\n\nSin plantillas: pensamos la estrategia y hacemos la marca, la web y el contenido a la medida de lo que ya eres.\n\nEscríbenos por DM o en unmake.studio.",
+   "media": [
+    "/media/banco/P1.jpg"
+   ],
+   "portada": "/media/banco/P1.jpg",
+   "redes": {},
+   "descartada": false
+  },
+  {
+   "id": "u10",
+   "para": "ig",
+   "tipo": "post",
+   "categoria": "lab",
+   "idea": "La máquina prueba formas. La mano se queda.",
+   "cap": "La máquina prueba formas. La mano se queda.\n\nLas letras de nuestro logo cambian de forma todo el tiempo. La «a» no: es lo humano, y no se mueve.",
+   "media": [
+    "/media/banco/P2.jpg"
+   ],
+   "portada": "/media/banco/P2.jpg",
+   "redes": {},
+   "descartada": false
+  },
+  {
+   "id": "u11",
+   "para": "ig",
+   "tipo": "post",
+   "categoria": "postura",
+   "idea": "Lo que no decimos: soluciones integrales de excelencia",
+   "cap": "Lo que no decimos: «soluciones integrales de excelencia».\nLo que sí: hacemos webs.\n\nMenos frases que suenan a todos. Más cosas que se entienden en dos segundos.",
+   "media": [
+    "/media/banco/P3.jpg"
+   ],
+   "portada": "/media/banco/P3.jpg",
+   "redes": {},
+   "descartada": false
+  },
+  {
+   "id": "u12",
+   "para": "ig",
+   "tipo": "post",
+   "categoria": "detrás",
+   "idea": "Cómo trabajamos, paso 2 de 4: elegir",
+   "cap": "Paso 2 de 4: elegir.\n\nDe todo lo que eres, elegimos lo que se queda. Lo demás se desarma.\n\nTe llevas la frase de por qué te eligen.",
+   "media": [
+    "/media/banco/P5.jpg"
+   ],
+   "portada": "/media/banco/P5.jpg",
+   "redes": {},
+   "descartada": false
+  },
+  {
+   "id": "u13",
+   "para": "ig",
+   "tipo": "post",
+   "categoria": "juego",
+   "idea": "¿Deshacer todo?",
+   "cap": "¿Deshacer todo?\n\nA veces empezar de cero también es un plan.",
+   "media": [
+    "/media/banco/P6.jpg"
+   ],
+   "portada": "/media/banco/P6.jpg",
+   "redes": {},
+   "descartada": false
+  }
+ ]
+}
