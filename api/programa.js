@@ -1,8 +1,8 @@
 // Cola de contenido de Unmake (fuente/programa.json en GitHub). Una pieza por día en Instagram. Las reglas están en reglas.js.
 // Cada pieza guarda su estado por red: redes.ig / redes.li = { estado: 'elegida'|'publicada', fecha }.
-// Necesita en Vercel: GITHUB_TOKEN (token fine-grained con Contents: Read and write sobre Jaywrkr/unmake-contenido).
-const URL = 'https://api.github.com/repos/Jaywrkr/unmake-contenido/contents/fuente/programa.json';
-const H = () => ({ authorization: 'Bearer ' + process.env.GITHUB_TOKEN, accept: 'application/vnd.github+json', 'user-agent': 'unmake-contenido' });
+// Necesita en Vercel: GITHUB_TOKEN (token fine-grained con Contents: Read and write sobre Jaywrkr/unmakeplanner).
+const URL = 'https://api.github.com/repos/Jaywrkr/unmakeplanner/contents/fuente/programa.json';
+const H = () => ({ authorization: 'Bearer ' + process.env.GITHUB_TOKEN, accept: 'application/vnd.github+json', 'user-agent': 'unmakeplanner' });
 async function leer() {
   const r = await fetch(URL + '?ref=main', { headers: H(), cache: 'no-store' });
   if (!r.ok) throw new Error('github ' + r.status);
