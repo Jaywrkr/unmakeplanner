@@ -196,6 +196,354 @@
    "portada": "/media/banco/P6.jpg",
    "redes": {},
    "descartada": false
+  },
+  {
+   "id": "k01",
+   "para": "ig",
+   "tipo": "post",
+   "categoria": "postura",
+   "idea": "Tu logo no necesita una lupa",
+   "cap": "Tu logo no necesita una lupa.\nNi un engranaje, ni una bombilla, ni un apretón de manos.\n\nLo que te hace distinto casi nunca es el dibujo de tu rubro.",
+   "media": [
+    "/media/banco/k01.jpg"
+   ],
+   "portada": "/media/banco/k01.jpg",
+   "redes": {},
+   "descartada": false
+  },
+  {
+   "id": "k02",
+   "para": "ig",
+   "tipo": "post",
+   "categoria": "postura",
+   "idea": "El degradado no es una estrategia",
+   "cap": "El degradado no es una estrategia.\nDecorar es fácil. Decidir qué se queda es el trabajo.",
+   "media": [
+    "/media/banco/k02.jpg"
+   ],
+   "portada": "/media/banco/k02.jpg",
+   "redes": {},
+   "descartada": false
+  },
+  {
+   "id": "k03",
+   "para": "ig",
+   "tipo": "carrusel",
+   "categoria": "postura",
+   "idea": "Palabras prohibidas: lo que nunca escribimos en una web",
+   "cap": "Palabras prohibidas.\nTres frases que aparecen en todas las webs y no dicen nada. Y lo que escribimos en su lugar.\n\n¿Cuál agregarías a la lista?",
+   "media": [
+    "/media/banco/k03-1.jpg",
+    "/media/banco/k03-2.jpg",
+    "/media/banco/k03-3.jpg",
+    "/media/banco/k03-4.jpg"
+   ],
+   "portada": "/media/banco/k03-1.jpg",
+   "redes": {},
+   "descartada": false
+  },
+  {
+   "id": "k04",
+   "para": "ig",
+   "tipo": "post",
+   "categoria": "postura",
+   "idea": "Una marca no es un logo",
+   "cap": "Una marca no es un logo.\nEs el logo, los colores, la web, cómo contestas un mensaje y lo que la gente cuenta de ti. Todo diciendo lo mismo.",
+   "media": [
+    "/media/banco/k04.jpg"
+   ],
+   "portada": "/media/banco/k04.jpg",
+   "redes": {},
+   "descartada": false
+  },
+  {
+   "id": "k05",
+   "para": "ig",
+   "tipo": "post",
+   "categoria": "postura",
+   "idea": "Si no se ve en el celular, no existe",
+   "cap": "Si no se ve en el celular, no existe.\nCasi todos tus clientes te buscan desde el teléfono. Tu web se diseña primero ahí.",
+   "media": [
+    "/media/banco/k05.jpg"
+   ],
+   "portada": "/media/banco/k05.jpg",
+   "redes": {},
+   "descartada": false
+  },
+  {
+   "id": "k06",
+   "para": "ig",
+   "tipo": "post",
+   "categoria": "postura",
+   "idea": "Lo que no hacemos",
+   "cap": "Lo que no hacemos.\nPlantillas, logos con lupa, webs que no se ven en el celular, frases que suenan a todos.\n\nLo que sí: pensar primero y hacer después.",
+   "media": [
+    "/media/banco/k06.jpg"
+   ],
+   "portada": "/media/banco/k06.jpg",
+   "redes": {},
+   "descartada": false
+  },
+  {
+   "id": "k07",
+   "para": "ig",
+   "tipo": "carrusel",
+   "categoria": "útil",
+   "idea": "¿Te encuentra la IA? La prueba en 3 pasos",
+   "cap": "¿Te encuentra la IA?\nHoy mucha gente ya no busca en Google: le pregunta a un asistente. La prueba toma un minuto.\n\nGuárdalo y hazlo hoy.",
+   "media": [
+    "/media/banco/k07-1.jpg",
+    "/media/banco/k07-2.jpg",
+    "/media/banco/k07-3.jpg",
+    "/media/banco/k07-4.jpg"
+   ],
+   "portada": "/media/banco/k07-1.jpg",
+   "redes": {},
+   "descartada": false
+  },
+  {
+   "id": "k08",
+   "para": "ig",
+   "tipo": "post",
+   "categoria": "útil",
+   "idea": "Dos colores, no siete",
+   "cap": "Dos colores, no siete.\nUna marca se reconoce por lo que repite. Elige uno principal y uno de apoyo, y deja que el resto sea papel y tinta.",
+   "media": [
+    "/media/banco/k08.jpg"
+   ],
+   "portada": "/media/banco/k08.jpg",
+   "redes": {},
+   "descartada": false
+  },
+  {
+   "id": "k09",
+   "para": "ig",
+   "tipo": "post",
+   "categoria": "útil",
+   "idea": "La primera pantalla de tu web: 3 segundos",
+   "cap": "Tienes 3 segundos.\nLa primera pantalla de tu web tiene que decir qué haces, para quién y cómo te escriben. Lo demás puede esperar abajo.",
+   "media": [
+    "/media/banco/k09.jpg"
+   ],
+   "portada": "/media/banco/k09.jpg",
+   "redes": {},
+   "descartada": false
+  },
+  {
+   "id": "k10",
+   "para": "ig",
+   "tipo": "carrusel",
+   "categoria": "útil",
+   "idea": "Glosario sin jerga: dominio, hosting y buscadores",
+   "cap": "Glosario sin jerga.\nTres palabras que te van a decir cuando hagas tu web, en palabras simples.\n\nGuárdalo para la próxima reunión.",
+   "media": [
+    "/media/banco/k10-1.jpg",
+    "/media/banco/k10-2.jpg",
+    "/media/banco/k10-3.jpg",
+    "/media/banco/k10-4.jpg"
+   ],
+   "portada": "/media/banco/k10-1.jpg",
+   "redes": {},
+   "descartada": false
+  },
+  {
+   "id": "k11",
+   "para": "ig",
+   "tipo": "post",
+   "categoria": "ingenio",
+   "idea": "Señalética para la casa: aquí se pierden las llaves",
+   "cap": "Señalética para la casa.\nSi los aeropuertos tienen, ¿por qué tu casa no?\n\nNº 1: aquí se pierden las llaves.",
+   "media": [
+    "/media/banco/k11.jpg"
+   ],
+   "portada": "/media/banco/k11.jpg",
+   "redes": {},
+   "descartada": false
+  },
+  {
+   "id": "k12",
+   "para": "ig",
+   "tipo": "carrusel",
+   "categoria": "ingenio",
+   "idea": "Cerrado por…: carteles con excusas honestas",
+   "cap": "Cerrado por…\nCarteles con excusas honestas. Si vas a cerrar, que al menos se lea bien.\n\n¿Cuál pondrías en tu negocio?",
+   "media": [
+    "/media/banco/k12-1.jpg",
+    "/media/banco/k12-2.jpg",
+    "/media/banco/k12-3.jpg",
+    "/media/banco/k12-4.jpg"
+   ],
+   "portada": "/media/banco/k12-1.jpg",
+   "redes": {},
+   "descartada": false
+  },
+  {
+   "id": "k13",
+   "para": "ig",
+   "tipo": "post",
+   "categoria": "ingenio",
+   "idea": "Tarjeta de presentación para tu perro",
+   "cap": "Tarjeta de presentación para tu perro.\nCargo, horario y contacto, como corresponde.\n\nEtiqueta a alguien que necesita una.",
+   "media": [
+    "/media/banco/k13.jpg"
+   ],
+   "portada": "/media/banco/k13.jpg",
+   "redes": {},
+   "descartada": false
+  },
+  {
+   "id": "k14",
+   "para": "ig",
+   "tipo": "post",
+   "categoria": "ingenio",
+   "idea": "Marcas para lo que no tiene marca: el lunes",
+   "cap": "Marcas para lo que no tiene marca.\nNº 1: el lunes.\n\nLetras que empiezan con ganas y se van apagando.",
+   "media": [
+    "/media/banco/k14.jpg"
+   ],
+   "portada": "/media/banco/k14.jpg",
+   "redes": {},
+   "descartada": false
+  },
+  {
+   "id": "k15",
+   "para": "ig",
+   "tipo": "post",
+   "categoria": "juego",
+   "idea": "Encuentra el error",
+   "cap": "Encuentra el error.\nCuando lo veas, ya no vas a poder dejar de verlo. Así se siente un detalle mal puesto.\n\nComenta la fila y la columna.",
+   "media": [
+    "/media/banco/k15.jpg"
+   ],
+   "portada": "/media/banco/k15.jpg",
+   "redes": {},
+   "descartada": false
+  },
+  {
+   "id": "k16",
+   "para": "ig",
+   "tipo": "post",
+   "categoria": "juego",
+   "idea": "¿Plantilla o propio?",
+   "cap": "¿Plantilla o propio?\nResponde en los comentarios. Sin juzgar.",
+   "media": [
+    "/media/banco/k16.jpg"
+   ],
+   "portada": "/media/banco/k16.jpg",
+   "redes": {},
+   "descartada": false
+  },
+  {
+   "id": "k17",
+   "para": "ig",
+   "tipo": "post",
+   "categoria": "juego",
+   "idea": "Completa la frase: mi negocio es…",
+   "cap": "Completa la frase.\nMi negocio es ________.\n\nLas mejores respuestas se vuelven pieza.",
+   "media": [
+    "/media/banco/k17.jpg"
+   ],
+   "portada": "/media/banco/k17.jpg",
+   "redes": {},
+   "descartada": false
+  },
+  {
+   "id": "k18",
+   "para": "ig",
+   "tipo": "post",
+   "categoria": "detrás",
+   "idea": "final_final_v3_ahora_si.ai",
+   "cap": "Todo diseñador tiene un archivo con este nombre.\nNosotros también. La diferencia es que al final sí lo renombramos.",
+   "media": [
+    "/media/banco/k18.jpg"
+   ],
+   "portada": "/media/banco/k18.jpg",
+   "redes": {},
+   "descartada": false
+  },
+  {
+   "id": "k19",
+   "para": "ig",
+   "tipo": "post",
+   "categoria": "detrás",
+   "idea": "El ritmo del trabajo: ctrl+z, ctrl+z, ctrl+z, ctrl+s",
+   "cap": "El ritmo real del trabajo.\nDeshacer tres veces. Guardar una.",
+   "media": [
+    "/media/banco/k19.jpg"
+   ],
+   "portada": "/media/banco/k19.jpg",
+   "redes": {},
+   "descartada": false
+  },
+  {
+   "id": "k20",
+   "para": "ig",
+   "tipo": "post",
+   "categoria": "detrás",
+   "idea": "Un día de trabajo como lista de cambios",
+   "cap": "Un día cualquiera, como lista de cambios.\nCasi todo el trabajo es deshacer.",
+   "media": [
+    "/media/banco/k20.jpg"
+   ],
+   "portada": "/media/banco/k20.jpg",
+   "redes": {},
+   "descartada": false
+  },
+  {
+   "id": "k21",
+   "para": "ig",
+   "tipo": "post",
+   "categoria": "detrás",
+   "idea": "Ocho logos tachados y el elegido",
+   "cap": "Ocho descartes y uno que se queda.\nEl trabajo que no se ve es el que hace que el último funcione.",
+   "media": [
+    "/media/banco/k21.jpg"
+   ],
+   "portada": "/media/banco/k21.jpg",
+   "redes": {},
+   "descartada": false
+  },
+  {
+   "id": "k22",
+   "para": "ig",
+   "tipo": "reel",
+   "categoria": "lab",
+   "idea": "Lab · Glitch: el logo prueba formas",
+   "cap": "Lab / Glitch.\nLas letras cambian de forma cada pocos cuadros. La «a» y el punto, nunca.\n\nLa máquina prueba. La mano se queda.",
+   "media": [
+    "/media/banco/k22.mp4"
+   ],
+   "portada": "/media/banco/k22-portada.jpg",
+   "redes": {},
+   "descartada": false
+  },
+  {
+   "id": "k23",
+   "para": "ig",
+   "tipo": "reel",
+   "categoria": "lab",
+   "idea": "Lab · Tragamonedas: cada letra gira y se detiene",
+   "cap": "Lab / Tragamonedas.\nCada letra gira como un rodillo y se detiene en su forma.",
+   "media": [
+    "/media/banco/k23.mp4"
+   ],
+   "portada": "/media/banco/k23-portada.jpg",
+   "redes": {},
+   "descartada": false
+  },
+  {
+   "id": "k24",
+   "para": "ig",
+   "tipo": "reel",
+   "categoria": "lab",
+   "idea": "Lab · Armando tu marca: de 0% a 100%",
+   "cap": "Armando tu marca.\nDe 0% a 100%, una decisión a la vez.",
+   "media": [
+    "/media/banco/k24.mp4"
+   ],
+   "portada": "/media/banco/k24-portada.jpg",
+   "redes": {},
+   "descartada": false
   }
  ]
 }
