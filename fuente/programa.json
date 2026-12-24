@@ -813,6 +813,263 @@
    "portada": "/media/banco/k43-portada.jpg",
    "redes": {},
    "descartada": false
+  },
+  {
+   "id": "d01",
+   "para": "ig",
+   "tipo": "post",
+   "categoria": "dirección de arte",
+   "idea": "Cartel para un festival de jazz que no existe",
+   "cap": "Nadie nos lo pidió, nº 1.\nCartel para un festival de jazz que no existe: tres noches junto al río.\n\nSi mañana existiera, ya tiene cara.",
+   "media": [
+    "/media/banco/d01.jpg"
+   ],
+   "portada": "/media/banco/d01.jpg",
+   "redes": {},
+   "descartada": false
+  },
+  {
+   "id": "d02",
+   "para": "ig",
+   "tipo": "post",
+   "categoria": "dirección de arte",
+   "idea": "Etiqueta para un vino de páramo",
+   "cap": "Nadie nos lo pidió, nº 2.\nEtiqueta para un vino cultivado a 2 900 metros. Las curvas son el mapa del cerro.\n\nElegante sin ponerse solemne.",
+   "media": [
+    "/media/banco/d02.jpg"
+   ],
+   "portada": "/media/banco/d02.jpg",
+   "redes": {},
+   "descartada": false
+  },
+  {
+   "id": "d03",
+   "para": "ig",
+   "tipo": "post",
+   "categoria": "dirección de arte",
+   "idea": "Portada para un EP de electrónica",
+   "cap": "Nadie nos lo pidió, nº 3.\nPortada para un EP de electrónica. Dos tramas de círculos que no coinciden: el ojo hace el resto.\n\nSe ve como suena.",
+   "media": [
+    "/media/banco/d03.jpg"
+   ],
+   "portada": "/media/banco/d03.jpg",
+   "redes": {},
+   "descartada": false
+  },
+  {
+   "id": "d04",
+   "para": "ig",
+   "tipo": "post",
+   "categoria": "dirección de arte",
+   "idea": "Cartel para una película que nadie filmó",
+   "cap": "Nadie nos lo pidió, nº 4.\nCartel para una película que nadie filmó. Un sol, una calle, alguien que se va.\n\nCon tres formas ya hay historia.",
+   "media": [
+    "/media/banco/d04.jpg"
+   ],
+   "portada": "/media/banco/d04.jpg",
+   "redes": {},
+   "descartada": false
+  },
+  {
+   "id": "d05",
+   "para": "ig",
+   "tipo": "post",
+   "categoria": "dirección de arte",
+   "idea": "Marca para una heladería de barrio",
+   "cap": "Nadie nos lo pidió, nº 5.\nMarca para una heladería de paila. Letras gordas, colores que se derriten.\n\nNo todo tiene que ser serio.",
+   "media": [
+    "/media/banco/d05.jpg"
+   ],
+   "portada": "/media/banco/d05.jpg",
+   "redes": {},
+   "descartada": false
+  },
+  {
+   "id": "d06",
+   "para": "ig",
+   "tipo": "post",
+   "categoria": "dirección de arte",
+   "idea": "Portada para una revista de verano",
+   "cap": "Nadie nos lo pidió, nº 6.\nPortada para una revista que sale solo en verano. La foto todavía no existe: la mancha ya dice el tono.\n\nDirección de arte antes que producción.",
+   "media": [
+    "/media/banco/d06.jpg"
+   ],
+   "portada": "/media/banco/d06.jpg",
+   "redes": {},
+   "descartada": false
+  },
+  {
+   "id": "d07",
+   "para": "ig",
+   "tipo": "post",
+   "categoria": "dirección de arte",
+   "idea": "Cartel tipográfico: todo mal, todo bien",
+   "cap": "Nadie nos lo pidió, nº 7.\nCartel sin imagen, sin adorno, sin pedir permiso. Solo letra.\n\nA veces la dirección de arte es quitar todo.",
+   "media": [
+    "/media/banco/d07.jpg"
+   ],
+   "portada": "/media/banco/d07.jpg",
+   "redes": {},
+   "descartada": false
+  },
+  {
+   "id": "d08",
+   "para": "ig",
+   "tipo": "post",
+   "categoria": "dirección de arte",
+   "idea": "Empaque para un café de altura",
+   "cap": "Nadie nos lo pidió, nº 8.\nEmpaque para un café de Loja. Papel, una tinta y un sello: lo justo para que se note el cuidado.\n\nSobrio también es una decisión.",
+   "media": [
+    "/media/banco/d08.jpg"
+   ],
+   "portada": "/media/banco/d08.jpg",
+   "redes": {},
+   "descartada": false
+  },
+  {
+   "id": "d09",
+   "para": "ig",
+   "tipo": "post",
+   "categoria": "dirección de arte",
+   "idea": "Lámina generativa: viento, edición de 100",
+   "cap": "Nadie nos lo pidió, nº 9.\nViento. Una lámina dibujada con código: 2 600 trazos que siguen una corriente que no se ve.\n\nEl código también es un pincel.",
+   "media": [
+    "/media/banco/d09.jpg"
+   ],
+   "portada": "/media/banco/d09.jpg",
+   "redes": {},
+   "descartada": false
+  },
+  {
+   "id": "d10",
+   "para": "ig",
+   "tipo": "post",
+   "categoria": "dirección de arte",
+   "idea": "Señalética para un museo del río",
+   "cap": "Nadie nos lo pidió, nº 10.\nDoce pictogramas para un museo del río. Un solo grosor de línea, un solo amarillo.\n\nUn sistema es una idea que se repite sin cansar.",
+   "media": [
+    "/media/banco/d10.jpg"
+   ],
+   "portada": "/media/banco/d10.jpg",
+   "redes": {},
+   "descartada": false
+  },
+  {
+   "id": "d11",
+   "para": "ig",
+   "tipo": "post",
+   "categoria": "dirección de arte",
+   "idea": "Cartel para una temporada de danza",
+   "cap": "Nadie nos lo pidió, nº 11.\nCartel para una temporada de danza. Círculo, triángulo, barra: tres cuerpos ocupando un espacio.\n\nLa geometría también baila.",
+   "media": [
+    "/media/banco/d11.jpg"
+   ],
+   "portada": "/media/banco/d11.jpg",
+   "redes": {},
+   "descartada": false
+  },
+  {
+   "id": "d12",
+   "para": "ig",
+   "tipo": "post",
+   "categoria": "dirección de arte",
+   "idea": "Identidad para un taller de cerámica",
+   "cap": "Nadie nos lo pidió, nº 12.\nIdentidad para un taller de cerámica. Un trazo que no cierra, un sello y mucho aire.\n\nEl vacío también se diseña.",
+   "media": [
+    "/media/banco/d12.jpg"
+   ],
+   "portada": "/media/banco/d12.jpg",
+   "redes": {},
+   "descartada": false
+  },
+  {
+   "id": "d13",
+   "para": "ig",
+   "tipo": "post",
+   "categoria": "dirección de arte",
+   "idea": "Portada para un libro que nadie escribió",
+   "cap": "Nadie nos lo pidió, nº 13.\nPortada para «Manual para perderse». El laberinto no tiene salida: revisa.\n\nUna portada tiene que contar el libro sin abrirlo.",
+   "media": [
+    "/media/banco/d13.jpg"
+   ],
+   "portada": "/media/banco/d13.jpg",
+   "redes": {},
+   "descartada": false
+  },
+  {
+   "id": "d14",
+   "para": "ig",
+   "tipo": "post",
+   "categoria": "dirección de arte",
+   "idea": "Cartel para una carrera 10K",
+   "cap": "Nadie nos lo pidió, nº 14.\nCartel para una 10K. Letra inclinada, estela y un verde que no se puede ignorar.\n\nSales a las 6. Llegas cuando llegas.",
+   "media": [
+    "/media/banco/d14.jpg"
+   ],
+   "portada": "/media/banco/d14.jpg",
+   "redes": {},
+   "descartada": false
+  },
+  {
+   "id": "d15",
+   "para": "ig",
+   "tipo": "post",
+   "categoria": "dirección de arte",
+   "idea": "Cartel psicodélico para una fiesta de luna llena",
+   "cap": "Nadie nos lo pidió, nº 15.\nCartel para una fiesta de luna llena. Todo se mueve aunque esté quieto.\n\nEl exceso, bien dirigido, también es criterio.",
+   "media": [
+    "/media/banco/d15.jpg"
+   ],
+   "portada": "/media/banco/d15.jpg",
+   "redes": {},
+   "descartada": false
+  },
+  {
+   "id": "d16",
+   "para": "ig",
+   "tipo": "post",
+   "categoria": "dirección de arte",
+   "idea": "Carátula para un videojuego de 8 bits",
+   "cap": "Nadie nos lo pidió, nº 16.\nCarátula para un videojuego donde corre un cuy. Píxel por píxel.\n\nHecho en Ecuador, pensado para cualquier pantalla.",
+   "media": [
+    "/media/banco/d16.jpg"
+   ],
+   "portada": "/media/banco/d16.jpg",
+   "redes": {},
+   "descartada": false
+  },
+  {
+   "id": "d17",
+   "para": "ig",
+   "tipo": "carrusel",
+   "categoria": "dirección de arte",
+   "idea": "Una panadería, cinco direcciones de arte",
+   "cap": "Una panadería. Cinco direcciones.\nLujo, popular, suizo, retro y digital: el mismo «Horno» puede verse de cinco maneras.\n\nNinguna es la correcta hasta saber para quién es. Ese es el trabajo.\n\n¿Con cuál te quedas?",
+   "media": [
+    "/media/banco/d17-1.jpg",
+    "/media/banco/d17-2.jpg",
+    "/media/banco/d17-3.jpg",
+    "/media/banco/d17-4.jpg",
+    "/media/banco/d17-5.jpg",
+    "/media/banco/d17-6.jpg"
+   ],
+   "portada": "/media/banco/d17-1.jpg",
+   "redes": {},
+   "descartada": false
+  },
+  {
+   "id": "d18",
+   "para": "ig",
+   "tipo": "reel",
+   "categoria": "dirección de arte",
+   "idea": "Reel · Una idea, cualquier forma: 21 direcciones en 10 segundos",
+   "cap": "Una idea. Cualquier forma.\nCartel, etiqueta, portada, empaque, señalética, código. Veintiún encargos que nadie nos pidió, en diez segundos.\n\nEl tuyo sí nos lo puedes pedir.",
+   "media": [
+    "/media/banco/d18.mp4"
+   ],
+   "portada": "/media/banco/d18-portada.jpg",
+   "redes": {},
+   "descartada": false
   }
  ]
 }
