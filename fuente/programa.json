@@ -544,6 +544,275 @@
    "portada": "/media/banco/k24-portada.jpg",
    "redes": {},
    "descartada": false
+  },
+  {
+   "id": "k25",
+   "para": "ig",
+   "tipo": "post",
+   "categoria": "postura",
+   "idea": "Diccionario: un·make, deshacer para volver a hacer",
+   "cap": "un·make. Verbo.\nDeshacer algo para volver a hacerlo bien.\n\nAsí trabajamos: primero se desarma lo que no sirve.",
+   "media": [
+    "/media/banco/k25.jpg"
+   ],
+   "portada": "/media/banco/k25.jpg",
+   "redes": {},
+   "descartada": false
+  },
+  {
+   "id": "k26",
+   "para": "ig",
+   "tipo": "post",
+   "categoria": "lab",
+   "idea": "El abecedario del logo: 25 formas, una sola voz",
+   "cap": "25 formas. Una sola voz.\nCada letra del logo tiene cinco versiones. La «a» no cambia nunca.\n\nPor eso se mueve y se sigue reconociendo.",
+   "media": [
+    "/media/banco/k26.jpg"
+   ],
+   "portada": "/media/banco/k26.jpg",
+   "redes": {},
+   "descartada": false
+  },
+  {
+   "id": "k27",
+   "para": "ig",
+   "tipo": "post",
+   "categoria": "postura",
+   "idea": "El recibo: lo que sí viene en la cuenta",
+   "cap": "Lo que sí viene en la cuenta.\nUna idea clara, un logo, una web. Cero lupas, cero plantillas, cero frases de todos.\n\nTotal: una marca.",
+   "media": [
+    "/media/banco/k27.jpg"
+   ],
+   "portada": "/media/banco/k27.jpg",
+   "redes": {},
+   "descartada": false
+  },
+  {
+   "id": "k28",
+   "para": "ig",
+   "tipo": "post",
+   "categoria": "juego",
+   "idea": "Pack de stickers para pegar en tu marca",
+   "cap": "Pack de stickers nº 1.\nPara pegar en tu marca cuando por fin se lo merezca.\n\n¿Cuál le pones hoy a la tuya?",
+   "media": [
+    "/media/banco/k28.jpg"
+   ],
+   "portada": "/media/banco/k28.jpg",
+   "redes": {},
+   "descartada": false
+  },
+  {
+   "id": "k29",
+   "para": "ig",
+   "tipo": "post",
+   "categoria": "útil",
+   "idea": "La tabla periódica de una marca",
+   "cap": "Los elementos de una marca.\nEmpieza por el 1 y termina en el 12: idea primero, criterio siempre.\n\nGuárdala. ¿Cuál le falta a la tuya?",
+   "media": [
+    "/media/banco/k29.jpg"
+   ],
+   "portada": "/media/banco/k29.jpg",
+   "redes": {},
+   "descartada": false
+  },
+  {
+   "id": "k30",
+   "para": "ig",
+   "tipo": "post",
+   "categoria": "útil",
+   "idea": "El semáforo de tu web",
+   "cap": "El semáforo de tu web.\nRojo: tarda más de 3 segundos. Amarillo: no dice qué haces. Verde: te escriben.\n\n¿En qué color está la tuya?",
+   "media": [
+    "/media/banco/k30.jpg"
+   ],
+   "portada": "/media/banco/k30.jpg",
+   "redes": {},
+   "descartada": false
+  },
+  {
+   "id": "k31",
+   "para": "ig",
+   "tipo": "post",
+   "categoria": "juego",
+   "idea": "Bingo de reuniones con la agencia",
+   "cap": "Bingo de reuniones.\nMarca las que has dicho alguna vez. No juzgamos.\n\nLínea completa: nos debes un café.",
+   "media": [
+    "/media/banco/k31.jpg"
+   ],
+   "portada": "/media/banco/k31.jpg",
+   "redes": {},
+   "descartada": false
+  },
+  {
+   "id": "k32",
+   "para": "ig",
+   "tipo": "post",
+   "categoria": "ecuador",
+   "idea": "0°: hecho en la mitad del mundo",
+   "cap": "Latitud 0°.\nDiseñado en Ecuador, en la mitad del mundo. Para donde haga falta.",
+   "media": [
+    "/media/banco/k32.jpg"
+   ],
+   "portada": "/media/banco/k32.jpg",
+   "redes": {},
+   "descartada": false
+  },
+  {
+   "id": "k33",
+   "para": "ig",
+   "tipo": "post",
+   "categoria": "ingenio",
+   "idea": "Pase de abordar: de plantilla a propio, solo ida",
+   "cap": "Solo ida.\nDe plantilla a propio, sin escalas. Pasajero: tu marca.\n\nEl embarque ya empezó.",
+   "media": [
+    "/media/banco/k33.jpg"
+   ],
+   "portada": "/media/banco/k33.jpg",
+   "redes": {},
+   "descartada": false
+  },
+  {
+   "id": "k34",
+   "para": "ig",
+   "tipo": "post",
+   "categoria": "ingenio",
+   "idea": "Tres colores con nombre propio",
+   "cap": "Tres colores. Con nombre propio.\nNaranja que no pide permiso. Papel de domingo. Tinta de contrato.\n\n¿Cómo se llaman los tuyos?",
+   "media": [
+    "/media/banco/k34.jpg"
+   ],
+   "portada": "/media/banco/k34.jpg",
+   "redes": {},
+   "descartada": false
+  },
+  {
+   "id": "k35",
+   "para": "ig",
+   "tipo": "carrusel",
+   "categoria": "útil",
+   "idea": "Anatomía de una web que vende, en 3 partes",
+   "cap": "Anatomía de una web que vende.\nArriba: qué haces. En medio: la prueba. Abajo: cómo escribirte.\n\nGuárdalo y compara con la tuya.",
+   "media": [
+    "/media/banco/k35-1.jpg",
+    "/media/banco/k35-2.jpg",
+    "/media/banco/k35-3.jpg",
+    "/media/banco/k35-4.jpg"
+   ],
+   "portada": "/media/banco/k35-1.jpg",
+   "redes": {},
+   "descartada": false
+  },
+  {
+   "id": "k36",
+   "para": "ig",
+   "tipo": "post",
+   "categoria": "útil",
+   "idea": "Antes de publicar: la lista de 4",
+   "cap": "Antes de publicar.\nSe lee en 2 segundos. Dice una sola cosa. Se entiende sin el caption. Y la última: ¿lo guardarías tú?\n\nGuárdala para tu próximo post.",
+   "media": [
+    "/media/banco/k36.jpg"
+   ],
+   "portada": "/media/banco/k36.jpg",
+   "redes": {},
+   "descartada": false
+  },
+  {
+   "id": "k37",
+   "para": "ig",
+   "tipo": "post",
+   "categoria": "detrás",
+   "idea": "Chat con cliente: más grande vs. más claro",
+   "cap": "—¿Me lo haces más grande?\n—Te lo hago más claro.\n\nCasi siempre era eso.",
+   "media": [
+    "/media/banco/k37.jpg"
+   ],
+   "portada": "/media/banco/k37.jpg",
+   "redes": {},
+   "descartada": false
+  },
+  {
+   "id": "k38",
+   "para": "ig",
+   "tipo": "post",
+   "categoria": "postura",
+   "idea": "404: marca no encontrada",
+   "cap": "404. Marca no encontrada.\nPasa cuando todo se parece a todo.\n\nLa solución no es otro logo: es saber qué te hace distinto.",
+   "media": [
+    "/media/banco/k38.jpg"
+   ],
+   "portada": "/media/banco/k38.jpg",
+   "redes": {},
+   "descartada": false
+  },
+  {
+   "id": "k39",
+   "para": "ig",
+   "tipo": "post",
+   "categoria": "útil",
+   "idea": "Tu logo mide un centímetro",
+   "cap": "Tu logo mide un centímetro.\nEn el celular, en la foto de perfil, en la esquina de un video. Diséñalo para ese tamaño y lo demás sale solo.",
+   "media": [
+    "/media/banco/k39.jpg"
+   ],
+   "portada": "/media/banco/k39.jpg",
+   "redes": {},
+   "descartada": false
+  },
+  {
+   "id": "k40",
+   "para": "ig",
+   "tipo": "post",
+   "categoria": "postura",
+   "idea": "El cruce: lo que quieres decir y lo que tu cliente quiere oír",
+   "cap": "Ni todo lo tuyo. Ni todo lo de ellos.\nUna marca vive donde se cruza lo que quieres decir con lo que tu cliente necesita oír.",
+   "media": [
+    "/media/banco/k40.jpg"
+   ],
+   "portada": "/media/banco/k40.jpg",
+   "redes": {},
+   "descartada": false
+  },
+  {
+   "id": "k41",
+   "para": "ig",
+   "tipo": "reel",
+   "categoria": "lab",
+   "idea": "Lab · Deshacer: tres frases de todos, reescritas",
+   "cap": "Deshacer.\nTres frases que están en todas las webs, borradas y vueltas a escribir.\n\nEso es unmake: deshacer para decirlo claro.",
+   "media": [
+    "/media/banco/k41.mp4"
+   ],
+   "portada": "/media/banco/k41-portada.jpg",
+   "redes": {},
+   "descartada": false
+  },
+  {
+   "id": "k42",
+   "para": "ig",
+   "tipo": "reel",
+   "categoria": "lab",
+   "idea": "Lab · El abecedario: 25 formas y una a que no cambia",
+   "cap": "El abecedario del logo.\nCinco versiones de cada letra. La «a», siempre la misma.",
+   "media": [
+    "/media/banco/k42.mp4"
+   ],
+   "portada": "/media/banco/k42-portada.jpg",
+   "redes": {},
+   "descartada": false
+  },
+  {
+   "id": "k43",
+   "para": "ig",
+   "tipo": "reel",
+   "categoria": "útil",
+   "idea": "Tres segundos: lo que tiene que decir tu primera pantalla",
+   "cap": "Tienes 3 segundos.\nQué haces, para quién y cómo te escriben. Si tu primera pantalla dice eso, ya ganaste.",
+   "media": [
+    "/media/banco/k43.mp4"
+   ],
+   "portada": "/media/banco/k43-portada.jpg",
+   "redes": {},
+   "descartada": false
   }
  ]
 }
