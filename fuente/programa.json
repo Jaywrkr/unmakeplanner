@@ -813,6 +813,244 @@
    "portada": "/media/banco/k43-portada.jpg",
    "redes": {},
    "descartada": false
+  },
+  {
+   "id": "e01",
+   "para": "ig",
+   "tipo": "post",
+   "categoria": "arte",
+   "idea": "Estudio 01 · Atractor: nueve millones de puntos y una ecuación",
+   "cap": "Estudio 01 · Atractor.\nNueve millones de puntos siguiendo una ecuación de dos líneas. Nadie dibujó esa forma: apareció.\n\nSin cliente, sin encargo. Porque sí.",
+   "media": [
+    "/media/banco/e01.jpg"
+   ],
+   "portada": "/media/banco/e01.jpg",
+   "redes": {},
+   "descartada": false
+  },
+  {
+   "id": "e02",
+   "para": "ig",
+   "tipo": "post",
+   "categoria": "arte",
+   "idea": "Estudio 02 · Curvas de nivel: una isla que no existe",
+   "cap": "Estudio 02 · Curvas de nivel.\nEl mapa de una isla que no existe. Cada color es una altura.\n\nA veces el trabajo es solo mirar cómo sube.",
+   "media": [
+    "/media/banco/e02.jpg"
+   ],
+   "portada": "/media/banco/e02.jpg",
+   "redes": {},
+   "descartada": false
+  },
+  {
+   "id": "e03",
+   "para": "ig",
+   "tipo": "post",
+   "categoria": "arte",
+   "idea": "Estudio 03 · Multitud: 1 700 círculos que no se tocan",
+   "cap": "Estudio 03 · Multitud.\n1 700 círculos. Ninguno toca a otro, todos caben.\n\nUna regla simple, repetida hasta que se vuelve imagen.",
+   "media": [
+    "/media/banco/e03.jpg"
+   ],
+   "portada": "/media/banco/e03.jpg",
+   "redes": {},
+   "descartada": false
+  },
+  {
+   "id": "e04",
+   "para": "ig",
+   "tipo": "post",
+   "categoria": "arte",
+   "idea": "Estudio 04 · Tejido: una sola pieza, girada al azar",
+   "cap": "Estudio 04 · Tejido.\nUna sola pieza: dos arcos en un cuadrado. Girada al azar 221 veces.\n\nEl orden sale solo.",
+   "media": [
+    "/media/banco/e04.jpg"
+   ],
+   "portada": "/media/banco/e04.jpg",
+   "redes": {},
+   "descartada": false
+  },
+  {
+   "id": "e05",
+   "para": "ig",
+   "tipo": "post",
+   "categoria": "arte",
+   "idea": "Estudio 05 · Interferencia: dos familias de círculos",
+   "cap": "Estudio 05 · Interferencia.\nDos familias de círculos, una naranja y una azul. Lo que ves en el cruce no está dibujado.\n\nLo pone el ojo.",
+   "media": [
+    "/media/banco/e05.jpg"
+   ],
+   "portada": "/media/banco/e05.jpg",
+   "redes": {},
+   "descartada": false
+  },
+  {
+   "id": "e06",
+   "para": "ig",
+   "tipo": "post",
+   "categoria": "arte",
+   "idea": "Estudio 06 · Vitral: setenta puntos y sus fronteras",
+   "cap": "Estudio 06 · Vitral.\nSetenta puntos al azar. Cada pedazo de vidrio es el territorio del punto más cercano.\n\nLa luz hace el resto.",
+   "media": [
+    "/media/banco/e06.jpg"
+   ],
+   "portada": "/media/banco/e06.jpg",
+   "redes": {},
+   "descartada": false
+  },
+  {
+   "id": "e07",
+   "para": "ig",
+   "tipo": "post",
+   "categoria": "arte",
+   "idea": "Estudio 07 · Péndulo: una línea que nunca repite su camino",
+   "cap": "Estudio 07 · Péndulo.\nDos péndulos que se van frenando, una sola línea que nunca pasa dos veces por el mismo sitio.\n\nPaciencia, pero dibujada.",
+   "media": [
+    "/media/banco/e07.jpg"
+   ],
+   "portada": "/media/banco/e07.jpg",
+   "redes": {},
+   "descartada": false
+  },
+  {
+   "id": "e08",
+   "para": "ig",
+   "tipo": "post",
+   "categoria": "arte",
+   "idea": "Estudio 08 · Partición: un rectángulo cortado 40 veces",
+   "cap": "Estudio 08 · Partición.\nUn rectángulo cortado una y otra vez, y un degradado en cada pedazo.\n\nComponer es decidir dónde cortar.",
+   "media": [
+    "/media/banco/e08.jpg"
+   ],
+   "portada": "/media/banco/e08.jpg",
+   "redes": {},
+   "descartada": false
+  },
+  {
+   "id": "e09",
+   "para": "ig",
+   "tipo": "post",
+   "categoria": "arte",
+   "idea": "Estudio 09 · Relieve: 88 líneas que rodean algo",
+   "cap": "Estudio 09 · Relieve.\n88 líneas rectas hasta que algo las empuja desde abajo.\n\nNo hay esfera. Solo líneas que se apartan.",
+   "media": [
+    "/media/banco/e09.jpg"
+   ],
+   "portada": "/media/banco/e09.jpg",
+   "redes": {},
+   "descartada": false
+  },
+  {
+   "id": "e10",
+   "para": "ig",
+   "tipo": "post",
+   "categoria": "arte",
+   "idea": "Estudio 10 · Semilla: el ángulo del girasol",
+   "cap": "Estudio 10 · Semilla.\n2 400 puntos, cada uno girado 137,5° respecto al anterior. Es el ángulo que usa un girasol.\n\nLa naturaleza ya había resuelto el diseño.",
+   "media": [
+    "/media/banco/e10.jpg"
+   ],
+   "portada": "/media/banco/e10.jpg",
+   "redes": {},
+   "descartada": false
+  },
+  {
+   "id": "e11",
+   "para": "ig",
+   "tipo": "post",
+   "categoria": "arte",
+   "idea": "Estudio 11 · La a: diecisiete mil trazos",
+   "cap": "Estudio 11 · La a.\nNuestra «a», hecha con diecisiete mil trazos sueltos. Ninguno sabe que es parte de una letra.\n\nDe lejos, marca. De cerca, pintura.",
+   "media": [
+    "/media/banco/e11.jpg"
+   ],
+   "portada": "/media/banco/e11.jpg",
+   "redes": {},
+   "descartada": false
+  },
+  {
+   "id": "e12",
+   "para": "ig",
+   "tipo": "post",
+   "categoria": "arte",
+   "idea": "Estudio 12 · Blando: seis esferas que se funden",
+   "cap": "Estudio 12 · Blando.\nSeis esferas que se acercaron demasiado y ya no son seis.\n\nLuz, sombra y volumen, sin ningún programa 3D.",
+   "media": [
+    "/media/banco/e12.jpg"
+   ],
+   "portada": "/media/banco/e12.jpg",
+   "redes": {},
+   "descartada": false
+  },
+  {
+   "id": "e13",
+   "para": "ig",
+   "tipo": "post",
+   "categoria": "arte",
+   "idea": "Estudio 13 · Humo: ruido doblado sobre sí mismo",
+   "cap": "Estudio 13 · Humo.\nRuido doblado sobre sí mismo tres veces. Parece tinta en agua; es una fórmula.\n\nNo se puede repetir a mano. Tampoco hace falta.",
+   "media": [
+    "/media/banco/e13.jpg"
+   ],
+   "portada": "/media/banco/e13.jpg",
+   "redes": {},
+   "descartada": false
+  },
+  {
+   "id": "e14",
+   "para": "ig",
+   "tipo": "post",
+   "categoria": "arte",
+   "idea": "Estudio 14 · Marea: 884 trazos girando en ola",
+   "cap": "Estudio 14 · Marea.\n884 trazos iguales. Solo cambia hacia dónde mira cada uno.\n\nEl movimiento está aunque la imagen esté quieta.",
+   "media": [
+    "/media/banco/e14.jpg"
+   ],
+   "portada": "/media/banco/e14.jpg",
+   "redes": {},
+   "descartada": false
+  },
+  {
+   "id": "e15",
+   "para": "ig",
+   "tipo": "reel",
+   "categoria": "arte",
+   "idea": "Reel · Atractor: la forma respira",
+   "cap": "Atractor, en movimiento.\nLa misma ecuación con dos números que cambian apenas. La forma respira.\n\nArte hecho con código. Porque sí.",
+   "media": [
+    "/media/banco/e15.mp4"
+   ],
+   "portada": "/media/banco/e15-portada.jpg",
+   "redes": {},
+   "descartada": false
+  },
+  {
+   "id": "e16",
+   "para": "ig",
+   "tipo": "reel",
+   "categoria": "arte",
+   "idea": "Reel · Semilla: el ángulo se mueve un cuarto de grado",
+   "cap": "Semilla, en movimiento.\nEl ángulo cambia menos de un cuarto de grado y todo el dibujo se reordena.\n\nUn número muy pequeño manda sobre todo lo demás.",
+   "media": [
+    "/media/banco/e16.mp4"
+   ],
+   "portada": "/media/banco/e16-portada.jpg",
+   "redes": {},
+   "descartada": false
+  },
+  {
+   "id": "e17",
+   "para": "ig",
+   "tipo": "reel",
+   "categoria": "arte",
+   "idea": "Reel · Marea: 884 trazos en ola",
+   "cap": "Marea, en movimiento.\n884 trazos girando en ola, sin principio ni final.\n\nPara mirarlo un rato.",
+   "media": [
+    "/media/banco/e17.mp4"
+   ],
+   "portada": "/media/banco/e17-portada.jpg",
+   "redes": {},
+   "descartada": false
   }
  ]
 }
